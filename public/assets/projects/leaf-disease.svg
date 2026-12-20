@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="ldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="50%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#ldBg)"/>
+
+  <!-- Main Card -->
+  <rect x="70" y="55" width="660" height="390" rx="22" fill="rgba(15,23,42,0.72)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="105" y="100" fill="#4ade80" font-family="system-ui, sans-serif" font-size="16" font-weight="900" letter-spacing="1">LEAF DISEASE DETECTION (HERBVISION AI)</text>
+  <rect x="530" y="80" width="165" height="28" rx="14" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="1"/>
+  <text x="612" y="98" fill="#bbf7d0" font-family="system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle">YOLOV8 • FEDAVG • FASTAPI</text>
+
+  <!-- Leaf Bounding Box Inspection Area -->
+  <rect x="105" y="135" width="270" height="260" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.12)"/>
+  <path d="M 240 175 C 300 205, 315 290, 240 355 C 165 290, 180 205, 240 175 Z" fill="url(#ldLeaf)" opacity="0.85"/>
+  <line x1="240" y1="185" x2="240" y2="350" stroke="#064e3b" stroke-width="3"/>
+  <!-- Detection Bounding Box -->
+  <rect x="180" y="210" width="120" height="95" rx="6" fill="rgba(245,158,11,0.15)" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <rect x="180" y="190" width="110" height="20" rx="4" fill="#fbbf24"/>
+  <text x="235" y="204" fill="#0f172a" font-family="system-ui, sans-serif" font-size="10" font-weight="900" text-anchor="middle">LEAF LESION BOX</text>
+
+  <!-- Right Diagnostics Panel -->
+  <rect x="405" y="135" width="290" height="75" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="425" y="162" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10" font-weight="800">DETECTED CLASSES (4)</text>
+  <text x="425" y="186" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Scab • BlackRot • CedarRust • Healthy</text>
+
+  <rect x="405" y="228" width="290" height="75" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="425" y="255" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10" font-weight="800">PIPELINE ARCHITECTURE</text>
+  <text x="425" y="279" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" font-weight="700">React 19 + FastAPI + Ultralytics YOLOv8n</text>
+
+  <rect x="405" y="321" width="290" height="74" rx="14" fill="rgba(74,222,128,0.1)" stroke="rgba(74,222,128,0.3)"/>
+  <text x="425" y="348" fill="#4ade80" font-family="system-ui, sans-serif" font-size="10" font-weight="800">FEDERATED TRAINING &amp; EXPORT</text>
+  <text x="425" y="372" fill="#dcfce7" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Non-IID FedAvg (3 Clients) • ONNX Edge</text>
+</svg>

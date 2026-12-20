@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="vpoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="50%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="vpoNode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#vpoBg)"/>
+
+  <!-- Telemetry Grid Lines -->
+  <g stroke="rgba(16,185,129,0.2)" stroke-width="1.5" stroke-dasharray="6,6">
+    <line x1="190" y1="265" x2="400" y2="155"/>
+    <line x1="190" y1="265" x2="400" y2="375"/>
+    <line x1="400" y1="155" x2="610" y2="265"/>
+    <line x1="400" y1="375" x2="610" y2="265"/>
+    <line x1="190" y1="265" x2="610" y2="265"/>
+  </g>
+
+  <!-- Central Digital Twin Node -->
+  <circle cx="400" cy="265" r="52" fill="rgba(16,185,129,0.2)" stroke="#10b981" stroke-width="3"/>
+  <circle cx="400" cy="265" r="32" fill="url(#vpoNode)"/>
+  <text x="400" y="262" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="900" text-anchor="middle">DIGITAL</text>
+  <text x="400" y="276" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="900" text-anchor="middle">TWIN</text>
+
+  <!-- SimPy Node -->
+  <circle cx="190" cy="265" r="34" fill="rgba(245,158,11,0.2)" stroke="#f59e0b" stroke-width="2"/>
+  <text x="190" y="269" fill="#fef08a" font-family="system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle">SIMPY</text>
+
+  <!-- PyTorch Autoencoder Node -->
+  <circle cx="400" cy="155" r="36" fill="rgba(6,182,212,0.2)" stroke="#06b6d4" stroke-width="2"/>
+  <text x="400" y="159" fill="#a5f3fc" font-family="system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle">PYTORCH</text>
+
+  <!-- ISA-18.2 Rules Node -->
+  <circle cx="400" cy="375" r="36" fill="rgba(168,85,247,0.2)" stroke="#a855f7" stroke-width="2"/>
+  <text x="400" y="379" fill="#f0abfc" font-family="system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle">ISA-18.2</text>
+
+  <!-- Grok XAI Node -->
+  <circle cx="610" cy="265" r="34" fill="rgba(59,130,246,0.2)" stroke="#3b82f6" stroke-width="2"/>
+  <text x="610" y="269" fill="#bfdbfe" font-family="system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle">GROK XAI</text>
+
+  <!-- Overlay Header -->
+  <rect x="50" y="30" width="700" height="52" rx="14" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="72" y="61" fill="#34d399" font-family="system-ui, sans-serif" font-size="15" font-weight="900" letter-spacing="1">
+    VIRTUAL PLANT OPERATOR — AI INDUSTRIAL TWIN
+  </text>
+  <text x="728" y="61" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="end">
+    REACT • TYPESCRIPT • FLASK • PYTORCH
+  </text>
+</svg>

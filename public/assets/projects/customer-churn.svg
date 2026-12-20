@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.08)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.02)"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="60%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="0" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Grid Lines -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="500"/>
+    <line x1="250" y1="0" x2="250" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="550" y1="0" x2="550" y2="500"/>
+    <line x1="700" y1="0" x2="700" y2="500"/>
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="230" x2="800" y2="230"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+  </g>
+
+  <!-- Ambient Glow Circles -->
+  <circle cx="200" cy="150" r="180" fill="#7c3aed" opacity="0.15" filter="blur(40px)"/>
+  <circle cx="600" cy="350" r="160" fill="#ec4899" opacity="0.12" filter="blur(40px)"/>
+
+  <!-- Main Glass Dashboard Box -->
+  <rect x="50" y="40" width="700" height="420" rx="20" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+
+  <!-- Top Dashboard Bar -->
+  <rect x="50" y="40" width="700" height="55" rx="20" fill="rgba(0,0,0,0.2)"/>
+  <circle cx="80" cy="67.5" r="6" fill="#ef4444"/>
+  <circle cx="100" cy="67.5" r="6" fill="#f59e0b"/>
+  <circle cx="120" cy="67.5" r="6" fill="#10b981"/>
+  
+  <text x="400" y="73" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1">
+    CUSTOMER CHURN PREDICTION MODEL
+  </text>
+  
+  <rect x="630" y="55" width="100" height="25" rx="12" fill="rgba(139,92,246,0.3)" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="680" y="72" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    ACCURACY 88.5%
+  </text>
+
+  <!-- Left Analytics Panel: ROC Curve & Retention Curve -->
+  <rect x="80" y="115" width="380" height="320" rx="14" fill="rgba(15,23,42,0.6)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="100" y="142" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13" font-weight="700">
+    Churn Risk Probability vs Tenure
+  </text>
+  
+  <!-- Axis -->
+  <line x1="120" y1="390" x2="430" y2="390" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <line x1="120" y1="170" x2="120" y2="390" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  
+  <!-- Grid Ticks -->
+  <line x1="120" y1="335" x2="430" y2="335" stroke="rgba(255,255,255,0.05)" stroke-dasharray="4,4"/>
+  <line x1="120" y1="280" x2="430" y2="280" stroke="rgba(255,255,255,0.05)" stroke-dasharray="4,4"/>
+  <line x1="120" y1="225" x2="430" y2="225" stroke="rgba(255,255,255,0.05)" stroke-dasharray="4,4"/>
+
+  <!-- Prediction Curve -->
+  <path d="M 120 200 C 180 210, 240 320, 310 360 T 430 380" fill="none" stroke="url(#lineGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  
+  <!-- Data Points -->
+  <circle cx="120" cy="200" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="210" cy="245" r="5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="310" cy="360" r="5" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="430" cy="380" r="5" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+
+  <!-- Right Panel: Confusion Matrix & Key Drivers -->
+  <rect x="480" y="115" width="240" height="150" rx="14" fill="rgba(15,23,42,0.6)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="500" y="140" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" font-weight="700">
+    Confusion Matrix
+  </text>
+
+  <!-- 2x2 Matrix -->
+  <rect x="500" y="155" width="95" height="45" rx="8" fill="rgba(16,185,129,0.25)" stroke="#10b981" stroke-width="1"/>
+  <text x="547" y="175" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle">TN: 1,420</text>
+  <text x="547" y="190" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">Retained</text>
+
+  <rect x="605" y="155" width="95" height="45" rx="8" fill="rgba(239,68,68,0.25)" stroke="#ef4444" stroke-width="1"/>
+  <text x="652" y="175" fill="#fecca3" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle">FP: 180</text>
+  <text x="652" y="190" fill="#fecca3" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">False Alarm</text>
+
+  <rect x="500" y="208" width="95" height="45" rx="8" fill="rgba(245,158,11,0.25)" stroke="#f59e0b" stroke-width="1"/>
+  <text x="547" y="228" fill="#fef08a" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle">FN: 125</text>
+  <text x="547" y="243" fill="#fef08a" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">Missed Churn</text>
+
+  <rect x="605" y="208" width="95" height="45" rx="8" fill="rgba(139,92,246,0.3)" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="652" y="228" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle">TP: 540</text>
+  <text x="652" y="243" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">Predicted Churn</text>
+
+  <!-- Right Panel 2: Feature Importance -->
+  <rect x="480" y="280" width="240" height="155" rx="14" fill="rgba(15,23,42,0.6)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="500" y="303" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" font-weight="700">
+    Top Feature Importance
+  </text>
+
+  <!-- Feature Bars -->
+  <text x="500" y="325" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Contract Type (Month-to-Month)</text>
+  <rect x="500" y="330" width="180" height="8" rx="4" fill="url(#accentGrad)"/>
+  
+  <text x="500" y="355" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Tenure (Months)</text>
+  <rect x="500" y="360" width="145" height="8" rx="4" fill="url(#accentGrad)"/>
+
+  <text x="500" y="385" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Total Monthly Charges</text>
+  <rect x="500" y="390" width="110" height="8" rx="4" fill="url(#accentGrad)"/>
+</svg>
