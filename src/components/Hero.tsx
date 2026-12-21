@@ -99,7 +99,7 @@ export const Hero: React.FC = () => {
             </a>
 
             <a
-              href="/Naga_Hari_Kiran_Reddy_Resume.pdf"
+              href="/Hari_Resume.pdf"
               download="Naga_Hari_Kiran_Reddy_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
