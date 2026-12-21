@@ -104,7 +104,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavClick }) => 
         {/* Desktop Resume CTA */}
         <div className="hidden md:flex items-center">
           <a
-            href="/Naga_Hari_Kiran_Reddy_Resume.pdf"
+            href="/Hari_Resume.pdf"
             download="Naga_Hari_Kiran_Reddy_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
@@ -118,7 +118,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavClick }) => 
         {/* Mobile Navbar Header */}
         <div className="flex md:hidden items-center justify-between w-full gap-3">
           <a
-            href="/Naga_Hari_Kiran_Reddy_Resume.pdf"
+            href="/Hari_Resume.pdf"
             download="Naga_Hari_Kiran_Reddy_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
